@@ -1,16 +1,63 @@
 ---
-title: 'Third post'
-description: 'Lorem ipsum dolor sit amet'
-pubDate: 'Jul 22 2022'
-heroImage: '../../assets/blog-placeholder-2.jpg'
+title: 'Elevating Developer Experience by Integrating Video into Technical Documentation'
+description: 'Elevating Developer Experience by Integrating Video into Technical Documentation'
+pubDate: 'Jun 22 2026'
+
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
+###  Overview
 
-Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc. Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra massa massa ultricies mi.
+* **Project Name:** Multimedia Integration for Complex Developer Workflows
+* **Role:** Lead Technical Writer & Content Strategist
+* **Objective:** I spearheaded an initiative to enrich traditional, text-based API and integration documentation with concise, targeted video walk-throughs to improve comprehension and accelerate onboarding.
+* **Key Outcome:** Reduced time-to-first-call for complex multi-tier integrations, improved user engagement on high-friction documentation pages, and catered to multimodal learning styles.
 
-Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
 
-Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id cursus metus aliquam eleifend mi.
 
-Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
+### The Problem & Challenge
+
+* **Cognitive Load on Complex Setups:** Certain technical procedures—such as authenticating multi-system OAuth flows, configuring hybrid cloud runtimes, or visually mapping fields in low-code platforms—are notoriously difficult to communicate through text and static screenshots alone.
+* **Changing Learning Preferences:** Modern developers and technical users increasingly prefer visual and audit-driven learning. Text-heavy pages were seeing high drop-off rates when users hit complex execution steps.
+* **Maintenance & Drift Risk:** Outdated videos can harm user trust faster than outdated text, making it critical to establish a sustainable, scalable strategy rather than just recording ad-hoc screencasts.
+
+
+
+### Strategy & Execution
+
+Instead of replacing text docs, I implemented a **hybrid multimedia strategy** where video served as a strategic accelerator alongside structured written guides:
+
+* **Micro-Demos over Long Lectures:** I focused on short, focused video clips (60–180 seconds) embedded directly at key friction points (e.g., "Configuring Web Services Server" or "Testing the GraphQL Endpoint").
+* **The "Show, Don't Just Tell" Information Architecture:**
+  * **Text/Code:** Remained the primary source of truth for searchable parameters, copy-pasteable snippets, and detailed specs.
+  * **Video:** Provided visual context, showing real-time feedback, UI state transitions, and expected runtime outputs.
+* **Standardized Scripting & Production Workflow:** I established a lightweight, repeatable production framework:
+  1. *Scripting from Docs:* Built video scripts directly from validated documentation steps to maintain technical precision.
+  2. *Focused Scope:* One video per distinct technical milestone.
+  3. *Accessibility First:* Added closed captions, clear audio narration, and transcript anchors for screen-reader and non-native English audience support.
+
+
+
+### Tools used
+
+* **Video Production & Editing:** Guidde
+* **Documentation:** Markdown
+* **Platform Context:** Boomi Integration, Agentstudio, GraphQL APIs
+
+
+
+### Results and impact
+
+* **Accelerated Time-to-Value:** Users reached successful deployment faster by following along visually with complex setup steps.
+* **Increased Page Engagement:** Pages featuring embedded micro-demos experienced higher average time-on-page and lower bounce rates compared to text-only counterparts.
+* **Improved Accessibility & Satisfaction:** Received positive feedback from developers who preferred visual verification before executing production API calls or infrastructure changes.
+* **Scalable Blueprint:** Created a repeatable video strategy that other documentation team members could easily replicate for future feature releases.
+
+### Live instances
+
+Here are some of the videos I have created:
+
+- [Why build a custom connector?](https://youtu.be/qUF29hM4wtY?si=3oxowUhgPGiMWxWB)
+
+- [Tracing sessions of Boomi Agent Garden agents](https://youtu.be/rcKGyBGVFzc?si=7hV4UCejhCax4oQ0)
+
+- [AI-Cataloging Your Agents](https://youtu.be/jiSX-YR3Pz8?si=9-ygg6NqefPfI99x)

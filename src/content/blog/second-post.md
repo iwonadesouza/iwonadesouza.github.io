@@ -1,16 +1,62 @@
 ---
-title: 'Second post'
-description: 'Lorem ipsum dolor sit amet'
-pubDate: 'Jul 15 2022'
-heroImage: '../../assets/blog-placeholder-4.jpg'
----
+title: 'Driving Multi-API Adoption'
+description: 'Driving Multi-API Adoption with Story-Driven Architecture Guides'
+pubDate: 'Aug 10 2026'
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
+--- 
 
-Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc. Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra massa massa ultricies mi.
+### Overview
 
-Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
+* **Project Name:** Multi-Unit Enterprise Agent Deployment Use Case Guide (Boomi Agent Garden APIs)
 
-Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id cursus metus aliquam eleifend mi.
+* **Role:** Technical Writer and API Documentation Architect
 
-Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
+* **Objective:** I designed and authored a narrative-driven use case guide to help developers and enterprise architects understand the distinct types of APIs available in Boomi Agent Garden (Design vs. Execute) and choose the right integration pattern for multi-unit rollouts.
+
+* **Key Outcome:** Increased feature awareness and API adoption by framing abstract technical capabilities within a relatable, multi-persona enterprise scenario (financial services rollout across regional branches and HQ).
+
+### Problem 
+
+* **The Feature Education Gap:** Boomi’s Agent Garden offers powerful APIs spanning two distinct paradigms (Design APIs for management/CI-CD and Execute APIs for runtime interaction), alongside embeddable widgets (EmbedKit). However, developers often struggled to distinguish when to use which API.
+
+* **The "One-Size-Fits-All" Fallacy:** Users frequently tried to force a single integration method (like custom building an entire chat UI) for use cases that were better suited for rapid widgets or automated CI/CD pipelines.
+
+* **The Documentation Hurdle:** Technical references list endpoints and payloads, but they don't explain *architectural intent* or how different company personas (DevOps, regional staff, enterprise developers) can leverage different APIs simultaneously.
+
+### Target audience
+
+* **Primary:** Enterprise architects, engineering managers, and technical leads planning large-scale AI agent rollouts across multiple business units or branches.
+
+* **Secondary:** Frontend and integration developers looking to choose the correct SDK, API endpoint, or CDN embedding strategy for their applications.
+
+### My solution and technical process
+
+To educate users on the full breadth of the API ecosystem, I structured the guide around a concrete, multi-constraint enterprise narrative:
+
+* **The Financial Services Scenario:** I introduced a fictional global firm rolling out a support-triage AI agent across 12 regional branches and a central HQ—each with wildly different technical constraints (zero engineering staff vs. deep CI/CD and custom CRM needs).
+
+* **The "Choose Your Path" Information Architecture:** I categorized the platform's capabilities into three clear, distinct technical paths:
+
+  1. *Path 1 (Execute API):* For deep integration, custom chat UIs (React/Vue), session lifecycle control, and CRM/data warehouse logging.
+
+  2. *Path 2 (Design API + CI/CD):* For DevOps teams treating agent configuration as code, automating multi-environment promotions via Git and version-controlled snapshots.
+
+  3. *Path 3 (EmbedKit CDN):* For resource-constrained regional branches needing rapid, one-line widget deployment without build tools.
+
+* **The Hybrid Approach Strategy:** I demonstrated how mature enterprises don't have to choose just one—showing how organizations can combine EmbedKit for public-facing sites with Execute APIs for internal tooling, all managed under the hood by Design APIs.
+
+### Tools and technologies used
+
+* **APIs and Protocols:** Boomi Agent Garden Design APIs, Execute APIs, Server-Sent Events (SSE) / JSON Polling
+
+* **Ecosystem and Tooling:** Agentstudio, EmbedKit CDN, Git / CI/CD pipelines, custom JavaScript/React UI frameworks
+
+* **Documentation Formats:** Markdown, interactive documentation hierarchies, architectural use-case guides
+
+### Results and impact
+
+* **Drove Cross-Product API Adoption:** Successfully encouraged developers to explore beyond basic chat UIs and adopt advanced automation tools (Design APIs and CI/CD integration).
+
+* **Clarified Product Boundaries:** Eliminated confusion between runtime execution and lifecycle management by mapping specific technical needs directly to the correct API endpoint.
+
+* **Enhanced Strategic Planning:** Provided enterprise architects with a blueprint for scaling AI agents across complex organizational structures without friction.

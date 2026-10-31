@@ -1,0 +1,37 @@
+---
+// src/components/ResumeButton.astro
+interface Props {
+  label?: string;
+}
+const { label = "Download resume (PDF)" } = Astro.props;
+---
+<a
+  class="resume-btn"
+  href="/IwonaDeSouzaCV.pdf"
+  download="IwonaDeSouzaCV.pdf"
+>
+  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none"
+       stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" />
+  </svg>
+  {label}
+</a>
+
+<style>
+  .resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1.25rem;
+    border-radius: 6px;
+    background: #1a1a1a;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.15s ease;
+  }
+  .resume-btn:hover,
+  .resume-btn:focus-visible {
+    background: #333;
+  }
+</style>

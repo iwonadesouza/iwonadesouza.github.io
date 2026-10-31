@@ -1,16 +1,51 @@
 ---
-title: 'First post'
-description: 'Lorem ipsum dolor sit amet'
-pubDate: 'Jul 08 2022'
-heroImage: '../../assets/blog-placeholder-3.jpg'
+title: 'Crafting a Story-Driven Use Case'
+description: 'Crafting a Story-Driven Use Case'
+pubDate: 'Aug 31 2026'
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
+## Overview
 
-Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc. Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra massa massa ultricies mi.
+* **Project Name:** Unifying Custom Providers in Agent Control Tower (ACT) — GraphQL Use Case Guide
+* **Role:** Technical Writer and API Documentation Architect
+* **Objective:** I designed and authored an end-to-end technical use case guide demonstrating how developers can use Boomi's GraphQL APIs to programmatically register and govern third-party or in-house AI agents that lack native integration.
+* **Key Outcome:** Transformed a complex set of GraphQL mutations and queries into an approachable, narrative-driven blueprint that helps users understand *when* and *why* to use the API via a realistic enterprise scenario.
 
-Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
 
-Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id cursus metus aliquam eleifend mi.
+### Problem 
+* **The Technical Complexity:** Boomi’s Agent Control Tower (ACT) provides centralized governance, but companies often run fragmented AI stacks—such as Amazon Bedrock, internal data science models, or niche custom tools that ACT doesn't natively recognize.
+* **The API Onboarding Wall:** GraphQL APIs (consisting of dozens of granular mutations and queries) can feel intimidating and abstract to developers if presented merely as an uncontextualized reference list. 
+* **The Documentation Gap:** Users needed to understand *how* the API pieces fit together sequentially (Authentication > Provider Creation > Agent Registration > Governance Attachment) rather than just reading parameter definitions.
 
-Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
+
+### Target audience
+* **Primary:** Enterprise developers, integration engineers, and platform architects building automation scripts or CI/CD pipelines to manage AI fleets.
+* **Secondary:** Security and compliance administrators looking to centralize disparate AI models under a single governance control plane.
+
+
+
+### Solution and technical process
+To make the documentation engaging and actionable, I engineered a relatable, end-to-end narrative scenario backed by a structured architectural path:
+
+* **The Made-Up Enterprise Scenario:** I introduced a fictional global enterprise running multi-stack AI (Amazon Bedrock, an in-house fraud-detection LLM, and a third-party pilot) to immediately ground the abstract technical problem in a real-world business pain point (lack of visibility and auditability).
+* **Sequential "Choose Your Path" Information Architecture:** I broke down a complex web of API interactions into three logical, distinct operational phases:
+  1. *Path 1:* Registering custom provider accounts (containers for un-integrated stacks).
+  2. *Path 2:* Registering and versioning agents under those containers.
+  3. *Path 3:* Layering on governance objects (guardrails, tasks, tools).
+* **Practical Developer Considerations:** I proactively documented crucial technical guardrails, such as handling 5-minute JWT expirations, managing API rate limits (HTTP 429), and leveraging CI/CD pipelines to treat the AI catalog like code.
+
+
+
+### Tools and technologies used
+* **APIs and Protocols:** Boomi GraphQL API, REST (for JWT generation), Basic Authentication, Bearer Tokens
+* **Platform and Ecosystem:** Boomi Agent Control Tower (ACT), Custom Type Provider Accounts
+* **Documentation Formats:** Markdown, interactive API Explorer, Altair GraphQL Client scripts
+
+
+
+### Results and impact
+* **Bridged the Theory-Practice Gap:** Turned a raw list of 28 mutations and 19 queries into an intuitive, story-driven workflow that developers could easily follow.
+* **Improved Developer Experience (DevEx):** Empowered teams to successfully onboard un-supported AI providers into a unified governance catalog without waiting for native platform updates.
+* **Encouraged Automation:** Provided clear guidelines on embedding GraphQL mutations into CI/CD pipelines for automated AI fleet management.
+
+Live Artifact: [Unify Custom Providers in Agent Control Tower](https://developer.boomi.com/docs/APIs/GraphQL/Use%20cases/Unify_providers_in_ACTt)

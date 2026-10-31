@@ -1,214 +1,67 @@
 ---
-title: 'Markdown Style Guide'
+title: 'Enabling Natural Language Data Insights with Boomi Agentstudio & Snowflake'
 description: 'Here is a sample of some basic Markdown syntax that can be used when writing Markdown content in Astro.'
-pubDate: 'Jun 19 2024'
-heroImage: '../../assets/blog-placeholder-1.jpg'
+pubDate: 'Jul 16 2026'
 ---
 
-Here is a sample of some basic Markdown syntax that can be used when writing Markdown content in Astro.
+### Overview
 
-## Headings
+- **Project Name:** Snowflake Query AI Agent Tutorial & Implementation
 
-The following HTML `<h1>`—`<h6>` elements represent six levels of section headings. `<h1>` is the highest section level while `<h6>` is the lowest.
+- **Role:** Technical Writer & Integration Architect
 
-# H1
+- **Objective:** Design a comprehensive, step-by-step tutorial and reference architecture enabling users to build, secure, and deploy an AI agent that translates natural language questions into secure SQL queries against Snowflake.
 
-## H2
+- **Key Outcome:** Empowered business and technical users to bridge the gap between unstructured conversation and structured data storage without writing manual SQL, accelerating Boomi Platform and Agentstudio adoption.
 
-### H3
+### Problem
 
-#### H4
+Before crafting this tutorial three challenges were observed:
 
-##### H5
+- The disconnect: Enterprise users often struggle to query data directly from warehouses like Snowflake without deep knowledge of SQL syntax or database schemas.
 
-###### H6
+- The integration hurdle: While platforms like Boomi Agentstudio make it easy to create AI agents, developers and tech writers needed a clear, authoritative blueprint showing how to bridge LLMs with secure enterprise data layers (REST endpoints, local/cloud runtimes, and Snowflake APIs).
 
-## Paragraph
+- Documentation gap: Without an end-to-end guide bridging AI orchestration, integration runtime design, and OpenAPI configuration, users faced a steep learning curve trying to adopt agentic workflows.
 
-Xerum, quo qui aut unt expliquam qui dolut labo. Aque venitatiusda cum, voluptionse latur sitiae dolessi aut parist aut dollo enim qui voluptate ma dolestendit peritin re plis aut quas inctum laceat est volestemque commosa as cus endigna tectur, offic to cor sequas etum rerum idem sintibus eiur? Quianimin porecus evelectur, cum que nis nust voloribus ratem aut omnimi, sitatur? Quiatem. Nam, omnis sum am facea corem alique molestrunt et eos evelece arcillit ut aut eos eos nus, sin conecerem erum fuga. Ri oditatquam, ad quibus unda veliamenimin cusam et facea ipsamus es exerum sitate dolores editium rerore eost, temped molorro ratiae volorro te reribus dolorer sperchicium faceata tiustia prat.
+### Target Audience
 
-Itatur? Quiatae cullecum rem ent aut odis in re eossequodi nonsequ idebis ne sapicia is sinveli squiatum, core et que aut hariosam ex eat.
+- Primary: Enterprise developers, integration engineers, and technical administrators looking to implement AI-driven automation.
 
-## Images
+- Secondary: Business analysts and power users interested in leveraging natural language queries (NLQ) to pull operational reports (e.g., HR metrics, department salaries) from data warehouses.
 
-### Syntax
+### Solution and technical process
 
-```markdown
-![Alt text](./full/or/relative/path/of/image)
-```
+To solve this, I structured the documentation to guide users seamlessly through the full lifecycle of agentic data workflows:
 
-### Output
+- Information Architecture (IA): I broke down a complex, multi-system workflow into 7 digestible phases: Web Services configuration, dual-runtime setup, API deployment, Agentstudio tool building, and YAML-based agent definition.
 
-![blog placeholder](../../assets/blog-placeholder-about.jpg)
+- Docs-as-Code & YAML Blueprints: I provided a production-ready agent YAML import snippet so users could immediately bootstrap their agent designs without starting from scratch.
 
-## Blockquotes
+- Dual-Runtime Strategy: I documented both deployment pathways clearly so users could choose the best fit for their architecture:
 
-The blockquote element represents content that is quoted from another source, optionally with a citation which must be within a `footer` or `cite` element, and optionally with in-line changes such as annotations and abbreviations.
+    - Cloud Runtime: Mapping incoming JSON payloads directly to the Snowflake SQL API via the OpenAPI connector.
 
-### Blockquote without attribution
+    - Local Runtime: Utilizing local runtimes, document properties, and JDBC connectors for secure, behind-the-firewall execution.
 
-#### Syntax
+- Guardrails & Security: I highlighted essential enterprise controls, such as implementing word-filter policies (e.g., blocking DELETE statements) to ensure safe, controlled database interactions.
 
-```markdown
-> Tiam, ad mint andaepu dandae nostion secatur sequo quae.  
-> **Note** that you can use _Markdown syntax_ within a blockquote.
-```
+### Tools used
 
-#### Output
+- Platform & AI: Boomi Platform, Agentstudio, Agent Garden
 
-> Tiam, ad mint andaepu dandae nostion secatur sequo quae.  
-> **Note** that you can use _Markdown syntax_ within a blockquote.
+- Data & Integration: Snowflake SQL API, OpenAPI Specification, Boomi Integration (Web Services Server, Mapping, REST Endpoints)
 
-### Blockquote with attribution
+- Formats & Standards: YAML, JSON, Markdown, RESTful APIs, Basic Auth / Programmatic Access Tokens
 
-#### Syntax
 
-```markdown
-> Don't communicate by sharing memory, share memory by communicating.<br>
-> — <cite>Rob Pike[^1]</cite>
-```
+### Results and impact
 
-#### Output
+- Accelerated onboarding: Reduced the cognitive load of setting up complex agentic workflows by providing a complete, copy-pasteable architecture and YAML blueprint.
 
-> Don't communicate by sharing memory, share memory by communicating.<br>
-> — <cite>Rob Pike[^1]</cite>
+- Drove product adoption: Successfully educated users on how to harness Agentstudio and maximize the Boomi Platform's enterprise integration capabilities.
 
-[^1]: The above quote is excerpted from Rob Pike's [talk](https://www.youtube.com/watch?v=PAAkCSZUG1c) during Gopherfest, November 18, 2015.
+- Streamlined the developer experience: Successfully translated a multi-tier architecture (LLM > REST API > Integration Middleware > Snowflake) into a clean, easy-to-follow technical guide.
 
-## Tables
 
-### Syntax
-
-```markdown
-| Italics   | Bold     | Code   |
-| --------- | -------- | ------ |
-| _italics_ | **bold** | `code` |
-```
-
-### Output
-
-| Italics   | Bold     | Code   |
-| --------- | -------- | ------ |
-| _italics_ | **bold** | `code` |
-
-## Code Blocks
-
-### Syntax
-
-we can use 3 backticks ``` in new line and write snippet and close with 3 backticks on new line and to highlight language specific syntax, write one word of language name after first 3 backticks, for eg. html, javascript, css, markdown, typescript, txt, bash
-
-````markdown
-```html
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Example HTML5 Document</title>
-  </head>
-  <body>
-    <p>Test</p>
-  </body>
-</html>
-```
-````
-
-### Output
-
-```html
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Example HTML5 Document</title>
-  </head>
-  <body>
-    <p>Test</p>
-  </body>
-</html>
-```
-
-## List Types
-
-### Ordered List
-
-#### Syntax
-
-```markdown
-1. First item
-2. Second item
-3. Third item
-```
-
-#### Output
-
-1. First item
-2. Second item
-3. Third item
-
-### Unordered List
-
-#### Syntax
-
-```markdown
-- List item
-- Another item
-- And another item
-```
-
-#### Output
-
-- List item
-- Another item
-- And another item
-
-### Nested list
-
-#### Syntax
-
-```markdown
-- Fruit
-  - Apple
-  - Orange
-  - Banana
-- Dairy
-  - Milk
-  - Cheese
-```
-
-#### Output
-
-- Fruit
-  - Apple
-  - Orange
-  - Banana
-- Dairy
-  - Milk
-  - Cheese
-
-## Other Elements — abbr, sub, sup, kbd, mark
-
-### Syntax
-
-```markdown
-<abbr title="Graphics Interchange Format">GIF</abbr> is a bitmap image format.
-
-H<sub>2</sub>O
-
-X<sup>n</sup> + Y<sup>n</sup> = Z<sup>n</sup>
-
-Press <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Delete</kbd> to end the session.
-
-Most <mark>salamanders</mark> are nocturnal, and hunt for insects, worms, and other small creatures.
-```
-
-### Output
-
-<abbr title="Graphics Interchange Format">GIF</abbr> is a bitmap image format.
-
-H<sub>2</sub>O
-
-X<sup>n</sup> + Y<sup>n</sup> = Z<sup>n</sup>
-
-Press <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Delete</kbd> to end the session.
-
-Most <mark>salamanders</mark> are nocturnal, and hunt for insects, worms, and other small creatures.
+Live Artifact: [Boomi Documentation - Creating a Snowflake Query Agent](https://help.boomi.com/docs/Atomsphere/Platform/Snowflake_query_agent)
