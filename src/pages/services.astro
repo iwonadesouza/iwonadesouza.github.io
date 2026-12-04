@@ -1,0 +1,234 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="Technical Writing Services | Iwona DeSouza"
+      description="Technical writing and documentation services covering APIs, AI platforms, product documentation, information architecture and docs-as-code."
+    />
+  </head>
+  <body>
+    <Header />
+    <main>
+      <section class="services-intro">
+        <p class="eyebrow">What I do</p>
+        <h1>Technical documentation that makes complex products easier to use.</h1>
+        <p class="intro-copy">
+          I help technology teams turn complex software, APIs and AI-powered
+          products into clear, useful documentation. My focus is on helping
+          developers and users understand what a product can do—and how to
+          get the most from it.
+        </p>
+      </section>
+
+      <section aria-labelledby="services-heading">
+        <h2 id="services-heading">Services</h2>
+        <div class="service-list">
+          <article class="service">
+            <p class="service-number">01</p>
+            <div>
+              <h3>API and developer documentation</h3>
+              <p>
+                Documentation that helps developers understand, integrate and
+                work confidently with your APIs and platforms.
+              </p>
+              <ul>
+                <li>REST and GraphQL API reference documentation</li>
+                <li>Authentication, configuration and integration guides</li>
+                <li>Developer tutorials, examples and troubleshooting</li>
+                <li>OpenAPI-based documentation workflows</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service">
+            <p class="service-number">02</p>
+            <div>
+              <h3>AI and enterprise product documentation</h3>
+              <p>
+                Structured product documentation for sophisticated enterprise
+                software, including AI agents and agent-building platforms.
+              </p>
+              <ul>
+                <li>Product and feature guides</li>
+                <li>Getting-started and workflow documentation</li>
+                <li>Release notes and what's-new content</li>
+                <li>Technical concepts and architecture explanations</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service">
+            <p class="service-number">03</p>
+            <div>
+              <h3>Information architecture and content strategy</h3>
+              <p>
+                Documentation structures that help people find the right
+                information without having to work for it.
+              </p>
+              <ul>
+                <li>Documentation audits and content inventories</li>
+                <li>Information architecture and navigation improvements</li>
+                <li>Content templates, standards and governance</li>
+                <li>Content quality and link-health improvements</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service">
+            <p class="service-number">04</p>
+            <div>
+              <h3>Docs-as-code and AI-assisted content operations</h3>
+              <p>
+                Practical workflows that make documentation easier to maintain,
+                review and scale alongside product development.
+              </p>
+              <ul>
+                <li>Markdown, Git and GitHub-based workflows</li>
+                <li>Documentation templates and review processes</li>
+                <li>AI-assisted writing workflows and reusable skills</li>
+                <li>Collaboration practices for writers, product and engineering</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service">
+            <p class="service-number">05</p>
+            <div>
+              <h3>UX writing and in-product content</h3>
+              <p>
+                Clear, consistent product language that connects the
+                documentation experience with the product itself.
+              </p>
+              <ul>
+                <li>UI labels, instructions and microcopy</li>
+                <li>Onboarding and in-product guidance</li>
+                <li>Help text and contextual explanations</li>
+                <li>Consistency between product content and help documentation</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-cta">
+        <h2>Have a documentation challenge?</h2>
+        <p>
+          If you’re building an API, an AI-powered product or enterprise
+          software that needs clearer documentation, let's talk.
+        </p>
+        <a class="contact-link" href="mailto:iwonadesouza17@gmail.com">
+          Get in touch <span aria-hidden="true">→</span>
+        </a>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>
+
+<style>
+  .services-intro {
+    margin-bottom: 3.5rem;
+  }
+
+  .eyebrow,
+  .service-number {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    max-width: 760px;
+    font-size: clamp(2.25rem, 6vw, 3.4rem);
+    line-height: 1.12;
+  }
+
+  .intro-copy {
+    max-width: 680px;
+    font-size: 1.1rem;
+  }
+
+  .service-list {
+    margin-top: 1.5rem;
+  }
+
+  .service {
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1.6rem 0;
+    border-top: 1px solid rgb(var(--gray-light));
+  }
+
+  .service-number {
+    margin: 0.35rem 0 0;
+  }
+
+  .service h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.35rem;
+  }
+
+  .service p {
+    margin-top: 0;
+  }
+
+  .service ul {
+    margin-bottom: 0;
+    padding-left: 1.25rem;
+  }
+
+  .service li {
+    margin: 0.25rem 0;
+  }
+
+  .contact-cta {
+    margin-top: 3rem;
+    padding: 2rem;
+    border-radius: 12px;
+    background: rgba(var(--gray-light), 0.45);
+  }
+
+  .contact-cta h2 {
+    font-size: 1.8rem;
+  }
+
+  .contact-cta p {
+    max-width: 620px;
+  }
+
+  .contact-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.65rem 1rem;
+    border-radius: 6px;
+    background: var(--accent);
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .contact-link:hover {
+    background: var(--accent-dark);
+    color: white;
+  }
+
+  @media (max-width: 520px) {
+    .service {
+      grid-template-columns: 2rem minmax(0, 1fr);
+      gap: 0.5rem;
+    }
+
+    .contact-cta {
+      padding: 1.25rem;
+    }
+  }
+</style>
