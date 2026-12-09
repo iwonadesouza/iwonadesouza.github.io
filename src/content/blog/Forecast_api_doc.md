@@ -4,7 +4,6 @@ description: "A technical writing case study covering API research, response val
 pubDate: 2026-12-09
 ---
 
-# Building Developer-Focused Documentation for the Open-Meteo Forecast API
 
 ## Project overview
 
