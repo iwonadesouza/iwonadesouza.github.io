@@ -339,16 +339,25 @@ const posts = (await getCollection('blog')).sort(
           {posts.map((post, index) => (
             <li class="project-card">
               <a href={`/blog/${post.id}/`}>
-                {post.data.heroImage && (
-                  <div class="project-image">
-                    <Image
-                      width={720}
-                      height={405}
-                      src={post.data.heroImage}
-                      alt={post.data.title}
-                    />
-                  </div>
-                )}
+               {post.data.thumbnail ? (
+  <div class="project-image">
+    <img
+      src={post.data.thumbnail}
+      alt={`${post.data.title} project thumbnail`}
+      loading="lazy"
+    />
+  </div>
+) : post.data.heroImage ? (
+  <div class="project-image">
+    <Image
+      width={720}
+      height={405}
+      src={post.data.heroImage}
+      alt={post.data.title}
+    />
+  </div>
+) : null}
+
 
                 <div class="project-content">
                   <p class="project-number">
