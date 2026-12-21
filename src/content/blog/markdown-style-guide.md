@@ -2,7 +2,7 @@
 title: 'Enabling Natural Language Data Insights with Boomi Agentstudio & Snowflake'
 description: 'Here is a sample of some basic Markdown syntax that can be used when writing Markdown content in Astro.'
 pubDate: 'Jul 16 2026'
-thumbnail: 'public\Images\Agentstudioandsnowflake.png'
+thumbnail: 'Images/Agentstudioandsnowflake.png'
 ---
 
 ### Overview

@@ -2,7 +2,7 @@
 title: 'Driving Multi-API Adoption'
 description: 'Driving Multi-API Adoption with Story-Driven Architecture Guides'
 pubDate: 'Aug 10 2026'
-thumbnail: 'public\Images\Multi_api_adoption.png'
+thumbnail: 'Images/Multi_api_adoption.png'
 
 --- 
 

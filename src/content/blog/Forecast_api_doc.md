@@ -2,7 +2,7 @@
 title: "Building Developer-Focused Documentation for the Open-Meteo Forecast API"
 description: "A technical writing case study covering API research, response validation, developer tutorials, and a docs-as-code publishing workflow."
 pubDate: 2026-12-09
-thumbnail: 'public\Images\Open API.png'
+thumbnail: 'Images/Open API.png'
 ---
 
 

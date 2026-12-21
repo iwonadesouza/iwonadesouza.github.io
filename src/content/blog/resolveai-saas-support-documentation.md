@@ -3,7 +3,7 @@
 title: 'ResolveAI: SaaS Support Documentation'
 description: 'A self-directed technical-writing project demonstrating SaaS end-user documentation, information architecture, and an interactive frontend prototype.'
 pubDate: 'Dec 14 2026'
-thumbnail: 'public\Images\Saas_doc.png'
+thumbnail: 'Images/Saas_doc.png'
 ---
 
 ## Overview
