@@ -2,7 +2,7 @@
 title: 'Elevating Developer Experience by Integrating Video into Technical Documentation'
 description: 'Elevating Developer Experience by Integrating Video into Technical Documentation'
 pubDate: 'Jun 22 2026'
-thumbnail: 'Images/Video_tech_docs.png'
+thumbnail: '/Images/Video_tech_docs.png'
 
 ---
 

@@ -2,7 +2,7 @@
 title: 'Crafting a Story-Driven Use Case'
 description: 'Crafting a Story-Driven Use Case'
 pubDate: 'Aug 31 2026'
-thumbnail: 'Images/GraphQL.png'
+thumbnail: '/Images/GraphQL.png'
 ---
 
 ## Overview
